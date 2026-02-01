@@ -1,0 +1,4 @@
+.env
+skoob_state.json
+*.csv
+venv
